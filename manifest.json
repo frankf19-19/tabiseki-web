@@ -1,0 +1,16 @@
+{
+  "name": "旅跡",
+  "short_name": "旅跡",
+  "description": "自動記錄去過哪裡、停留多久，並把照片整理成旅程",
+  "lang": "zh-Hant",
+  "start_url": "/tabiseki-web/",
+  "scope": "/tabiseki-web/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "icons": [
+    { "src": "/tabiseki-web/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/tabiseki-web/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
